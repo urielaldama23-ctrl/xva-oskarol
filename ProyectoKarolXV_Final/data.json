@@ -1,0 +1,37 @@
+[
+  {
+    "ID": "001",
+    "Nombre": "Familia López",
+    "Mesa": "5",
+    "Nº de personas": "4",
+    "Estado": "Pendiente"
+  },
+  {
+    "ID": "002",
+    "Nombre": "Ana García",
+    "Mesa": "3",
+    "Nº de personas": "2",
+    "Estado": "Pendiente"
+  },
+  {
+    "ID": "003",
+    "Nombre": "Karol",
+    "Mesa": "9",
+    "Nº de personas": "2",
+    "Estado": "Pendiente"
+  },
+  {
+    "ID": "004",
+    "Nombre": "Familia Méndez",
+    "Mesa": "4",
+    "Nº de personas": "3",
+    "Estado": "Pendiente"
+  },
+  {
+    "ID": "005",
+    "Nombre": "Luis Torres",
+    "Mesa": "1",
+    "Nº de personas": "1",
+    "Estado": "Pendiente"
+  }
+]

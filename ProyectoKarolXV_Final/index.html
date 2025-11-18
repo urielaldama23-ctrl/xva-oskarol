@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>XV Años Karol — Invitación</title>
+  <link rel="stylesheet" href="styles.css">
+  
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+</head>
+<body>
+  <main class="card center">
+    <h1>XV Años Karol 💜</h1>
+    <p class="lead">Gracias por acompañarnos en este día tan especial.</p>
+
+    <div id="invite-info" class="invite-box">
+      <p><strong>Invitado:</strong> <span id="guest-name">—</span></p>
+      <p><strong>Mesa:</strong> <span id="guest-table">—</span></p>
+      <p><strong>Invitados:</strong> <span id="guest-count">—</span></p>
+    </div>
+
+    <div class="actions">
+      <button id="open-maps">Abrir ubicación en Maps</button>
+      <button id="modo-control">Modo Control (encargado)</button>
+    </div>
+
+    <p class="small">Si este QR fue escaneado por el encargado, seleccione "Modo Control" e ingrese la contraseña.</p>
+  </main>
+  
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+:root{--bg:#fff;--card:#fff;--accent:#7b61ff}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Arial;margin:0;background:linear-gradient(180deg,#f7f5ff, #fff);padding:20px;color:#111}
+.center{max-width:520px;margin:40px auto}
+.card{max-width:900px;margin:20px auto;padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.08);background:var(--card)}
+h1{margin:0 0 8px;font-size:1.6rem;color:var(--accent)}
+.lead{margin:0 0 12px;color:#333}
+.invite-box{background:#f8f8ff;padding:12px;border-radius:8px;margin:12px 0}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+button{background:var(--accent);border:none;color:#fff;padding:10px 12px;border-radius:8px;cursor:pointer}
+button.secondary{background:#eee;color:#333}
+.small{font-size:0.85rem;color:#666}
+table{width:100%;border-collapse:collapse;margin-top:8px}
+table th, table td{padding:8px;border-bottom:1px solid #eee;text-align:left;font-size:0.95rem}

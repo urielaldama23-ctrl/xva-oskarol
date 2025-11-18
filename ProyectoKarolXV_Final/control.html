@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>XV Karol — Control de acceso</title>
+  <link rel="stylesheet" href="styles.css">
+  
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+  <script src="https://unpkg.com/html5-qrcode@2.3.8/minified/html5-qrcode.min.js"></script> 
+  
+</head>
+<body>
+  <main class="card">
+    <h1>Control de Acceso — XV Karol</h1>
+    <div id="auth">
+      <label>Contraseña:</label>
+      <input id="pwd" type="password" placeholder="Introduce la contraseña" />
+      <button id="btn-auth">Entrar</button>
+    </div>
+
+    <div id="panel" style="display:none;">
+      
+      <p class="small">Modo control: escanea el QR o selecciona el invitado.</p>
+      <div id="reader"></div> 
+      
+      <hr/>
+
+      <div id="guest-details" class="invite-box">
+        <p><strong>Invitado:</strong> <span id="g-name">—</span></p>
+        <p><strong>Mesa:</strong> <span id="g-table">—</span></p>
+        <p><strong>Accesos:</strong> <span id="g-count">0 / ?</span></p>
+        <p><strong>Estado:</strong> <span id="g-state">Pendiente</span></p>
+      </div>
+      
+      <div class="actions">
+        <select id="arrival-count-select">
+          <option value="1">1 persona</option>
+        </select> 
+        <button id="mark-arrived">🔢 Registrar Llegadas</button>
+        <button id="refresh" class="secondary">Actualizar Datos</button>
+      </div>
+
+      <hr/>
+      
+      <h2>Resumen del Evento</h2>
+      <p>Total personas invitadas: <span id="total">0</span></p>
+      <p>Personas llegadas: <span id="arrived">0</span></p>
+      <p>Personas por llegar: <span id="pending">0</span></p>
+
+      <h3>Lista completa de Invitados</h3>
+      <table id="guest-table-list">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Mesa</th>
+            <th>Total</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+        <tbody>
+          </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
